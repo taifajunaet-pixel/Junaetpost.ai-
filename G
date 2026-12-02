@@ -1,0 +1,20 @@
+Build a sleek, modern, responsive, and high-performance web application named "Junaidpost.ai" with a dark-first futuristic AI aesthetic, glassmorphism cards, smooth transitions, and mobile-first usability.
+
+1. SPLASH / ENTRY SCREEN ("Get Started"):
+- When a user first opens Junaidpost.ai, display a clean, captivating welcome/splash screen featuring the brand name "Junaidpost.ai", a concise tagline about AI-powered video & post creation, subtle ambient visual accents, and a prominent "Get Started" CTA button.
+- Clicking "Get Started" smoothly transitions the user into the main Home Page (Dashboard) without jarring page reloads. Include a subtle way to return to the welcome view or brand logo to go back to the Home Page.
+
+2. HOME PAGE & 6-TOOL SUITE:
+- On the Home Page, organize the workspace cleanly with a top navigation bar (showing Junaidpost.ai branding, quick tool switcher, and responsive mobile menu) and a grid showcasing **6 distinct AI tools** in an interactive, structured layout.
+- Make sure all 6 tool cards are clearly visible, clickable, and open dedicated interactive workspaces/modals/views:
+  1. **Agent Tool (Auto Video Generator)** — Featured/Primary Tool: Allows users to generate automatic videos from a topic, script, or prompt. Include controls for video style/theme, aspect ratio (e.g., 9:16 vertical, 16:9 landscape, 1:1 square), duration/pacing, voice/narration notes, scene-by-scene storyboard/script preview, and a simulated/interactive video generation pipeline with progress states and downloadable/previewable output structure.
+  2. **Post Tool (Smart Post Generator)** — Featured/Primary Tool: Allows users to create social media posts, captions, hooks, hashtags, and visual post concepts tailored to platforms (Instagram, Facebook, LinkedIn, X/YouTube community) with tone selection, length options, one-click copy, and live post preview card.
+  3. **Hook & Script Studio** — Generates viral opening hooks, storytelling beats, and structured scripts for short-form and long-form content.
+  4. **Visual & Scene Prompt Builder** — Helps craft detailed image/scene prompts, art styles, camera angles, and mood presets for visual generation.
+  5. **Caption & Hashtag Optimizer** — Refines existing drafts, improves engagement clarity, and curates relevant hashtags and CTAs.
+  6. **Content Calendar & Batch Planner** — Lets users organize planned videos and posts into a clean queue/schedule with status tags (Draft, Ready, Scheduled) and export/copy options.
+
+3. INTERACTIVE WORKSPACE & UX POLISH:
+- Clicking any of the 6 tools opens its dedicated interactive workspace smoothly, with a clear "Back to All Tools" navigation option.
+- Provide realistic sample presets/templates so users can test any tool immediately with one click, plus custom inputs, loading states, copy-to-clipboard buttons with confirmation feedback, and local storage persistence so user drafts/history aren't lost on refresh.
+- Ensure zero layout overflow, crisp typography, accessible contrast, and smooth animations across desktop and mobile screens.
